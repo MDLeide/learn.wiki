@@ -8,6 +8,26 @@ A [program](https://en.wikipedia.org/wiki/Software) is created by a developer us
 
 ## Code
 
+```cs
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Learn.Con
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello World!");
+            Console.ReadKey();
+        }
+    }
+}
+```
+
 [Code](https://en.wikipedia.org/wiki/Source_code), or source code, is what we use to describe to the computer what we would like to have happen. There are a [lot of different kinds of code](https://en.wikipedia.org/wiki/List_of_programming_languages), called languages. Some of them are very different from one another in their appearance and syntax (the way the words of the language are arranged), some of them are designed to address a wide variety of problems, others are designed to focus on a single issue, solving it effectively and efficiently.
 
 *We're going to dispense with the history lessons for the **most part** here, and focus on what we'll be using and how.*
